@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fajfield-reports"
+version = "0.1.0"
+description = "Render invoices and multi-page reports from Fajfield templates (.fjt) to PDF from Python, through a self-hosted Fajfield report server. RDLC-style reports without Windows."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Fajfield" }]
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["pdf", "report", "invoice", "rdlc", "crystal-reports", "erp", "django", "flask", "fastapi"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business",
+  "Topic :: Printing",
+  "Intended Audience :: Developers",
+]
+
+[project.urls]
+Homepage = "https://fajfield.com/developers/reports/"
+Source = "https://github.com/Fajfield/fajfield-reports-python"
+Issues = "https://github.com/Fajfield/fajfield-reports-python/issues"
+Designer = "https://fajfield.com/designer/report/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
